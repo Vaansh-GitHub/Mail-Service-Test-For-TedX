@@ -1,0 +1,27 @@
+{
+  "name": "tedx-mail-service",
+  "version": "1.0.0",
+  "description": "Standalone Queue-based Mailing Microservice for TedX",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@bull-board/api": "^8.0.0",
+    "@bull-board/express": "^8.0.0",
+    "bullmq": "^5.78.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.1",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "@types/nodemailer": "^6.4.14",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  }
+}
