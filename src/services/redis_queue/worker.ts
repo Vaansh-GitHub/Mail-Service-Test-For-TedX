@@ -25,7 +25,10 @@ const worker = new Worker(
       throw new Error(data?.message || "Error in sending mail");
     }
   },
-  { connection: connection as any }
+  { 
+    connection: connection as any,
+    stalledInterval: 300000 // Check for stalled jobs every 5 minutes (reduces command usage)
+  }
 );
 
 worker.on("completed", async (job, data) => {

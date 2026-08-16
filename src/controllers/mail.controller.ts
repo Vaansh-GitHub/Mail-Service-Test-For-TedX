@@ -30,6 +30,8 @@ export async function sendEmailHandler(req: Request, res: Response) {
           type: "exponential",
           delay: 5000,
         },
+        removeOnComplete: true,
+        removeOnFail: 100, // Keep last 100 failed jobs for debugging, auto-remove older ones
       }
     );
 
